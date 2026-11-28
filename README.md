@@ -1,4 +1,4 @@
-# SIMPLE API Deploy k8s
+# SIMPLE API Deploy Helm
 
 This is a repo to deploy simple-api on kubernetes.
 
